@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Azizbek</h1>
-<h3 align="center">Fullstack developer from Tashkent</h3>
+<h3 align="center">Front-end developer from Tashkent</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abdurahmoniy&label=Profile+visitors&color=orange&style=flat-square" alt="abdurahmoniy" /> </p>
 
