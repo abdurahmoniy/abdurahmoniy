@@ -15,7 +15,7 @@ I build scalable web applications with React, Next.js and Vue.js. At TenzorSoft 
 ## Selected projects
 
 - [**grove**](https://github.com/abdurahmoniy/grove): desktop home for local Git repositories (Electron, React, TypeScript)
-- [**daily-dairy**](https://github.com/abdurahmoniy/daily-dairy-front): full-stack app with a TypeScript client and a Node.js + Prisma backend ([backend repo](https://github.com/abdurahmoniy/daily-dairy-backend))
+- **daily-dairy**: full-stack app with a TypeScript client and a Node.js + Prisma backend ([backend repo](https://github.com/abdurahmoniy/daily-dairy-backend)). The client source is private.
 - **efBazaar** ([efbazaar.uz](https://efbazaar.uz)): super-app for the eFootball community in Uzbekistan (Next.js, Telegram WebApp). Source code is private.
 
 ## Contact
